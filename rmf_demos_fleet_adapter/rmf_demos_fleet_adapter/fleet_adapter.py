@@ -195,7 +195,7 @@ class RobotAdapter:
         self.name = name
         self.execution = None
         self.teleoperation = None
-        self.cmd_id = 0
+        self.cmd_id = int(time.time())
         self.update_handle = None
         self.configuration = configuration
         self.node = node
